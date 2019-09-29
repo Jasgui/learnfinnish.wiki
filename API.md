@@ -29,4 +29,8 @@ itemId _String_
 
 listId _String_
 ## /populate
+## /item/updatescore
+itemId _String_
+
+score _Number_
 
